@@ -3,15 +3,21 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+h1, h2, h3, p, ul {
+    margin-bottom: 10px;
+}
+
 .nav ul {
     list-style-type: none;
     background-color: rgba(140, 209, 255, 0.5);
+    padding: 12px 0;
 }
 
 .nav li {
     color: black;
     display: inline-block;
-    padding: 4px;
+    padding: 6px;
 }
 
 .nav li a {
@@ -21,9 +27,16 @@
 }
 
 .nav li a:hover {
-    background-color: rgba(140, 209, 255, 0.9);;
+    background-color: rgba(140, 209, 255, 0.9);
+    border: 2px solid rgba(140, 209, 255, 0.9);
+    border-radius: 8px;
 }
 
-.nav li a:after {
-    color: aliceblue;
+.container {
+    border: 2px solid rgba(255, 192, 140, 0.5);
+    border-radius: 8px;
+    background-color: rgba(255, 192, 140, 0.2);
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
 }
